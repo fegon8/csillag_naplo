@@ -54,4 +54,4 @@ PontozasiStrategia <|.. AlapPontozas
 PontozasiStrategia <|.. MelyegPontozas
 NaploSzolgaltatas --> PontozasiStrategia
 NaploSzolgaltatas "1" o-- "0..*" EszlelesiAlkalom
-@enduml
+@endumla
